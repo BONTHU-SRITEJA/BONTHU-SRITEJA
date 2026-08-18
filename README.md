@@ -1,10 +1,7 @@
 - 👋 Hi, I’m @BONTHU-SRITEJA
 - 👀 I’m interested in Andriod games and in animations
-- 🌱 I’m currently learning Java and Kotlin.
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: ...
+- 🌱 I’m currently learning Java, Python, data structures, machine learning algorthims.
+
 
 <!---
 BONTHU-SRITEJA/BONTHU-SRITEJA is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
